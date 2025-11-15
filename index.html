@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube.com Clone </title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+<body class="sidebar-hidden">
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <nav class="navbar">
+        <div class="nav-section nav-left">
+          <button class="nav-button menu-button">
+            <i class="uil uil-bars"></i>
+          </button>
+          <a href="#" class="nav-logo">
+            <img src="channel-pictures/youtube.png" class="logo-image">
+            <h2 class="logo-text">YouTube</h2>
+          </a>
+        </div>
+
+        <div class="nav-section nav-center">
+          <form action="#" class="search-form">
+            <input type="search" placeholder="Search" required class="search-input">
+            <button class="nav-button search-button">
+              <i class="uil uil-search"></i>
+            </button>
+          </form>
+          <button class="nav-button mic-button">
+            <i class="uil uil-microphone"></i>
+          </button>
+        </div>
+
+        <div class="nav-section nav-right">
+          <button class="nav-button search-button">
+            <i class="uil uil-search"></i>
+          </button>
+
+          <button class="nav-button theme-button">
+            <i class="uil uil-moon"></i>
+          </button>
+          <img src="channel-pictures/profile.jpg" class="user-image">
+          </a>
+        </div>
+      </nav>
+    </header>
+
+
+    <main class="main-layout">
+      <div class="screen-overlay"></div>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="nav-section nav-left">
+          <button class="nav-button menu-button">
+            <i class="uil uil-bars"></i>
+          </button>
+          <a href="#" class="nav-logo">
+            <img src="channel-pictures/youtube.png" class="logo-image">
+            <h2 class="logo-text">YouTube</h2>
+          </a>
+        </div>
+
+        <div class="link-container">
+          <div class="link-section">
+            <a href="#" class="link-item">
+              <i class="uil uil-estate"></i>Home
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-video"></i>Shorts
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-tv-retro"></i>Subscription
+            </a>
+          </div>
+          <div class="section-separator"></div>
+
+          <div class="link-section">
+            <h4 class="section-title">You</h4>
+            <a href="#" class="link-item">
+              <i class="uil uil-user-square"></i>Your channel
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-history"></i>History
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-clock"></i>Watch later
+            </a>
+          </div>
+          <div class="section-separator"></div>
+
+          <div class="link-section">
+            <h4 class="section-title">Explore</h4>
+            <a href="#" class="link-item">
+              <i class="uil uil-fire"></i>Trending
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-music"></i>Music
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-basketball"></i>Gaming
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-trophy"></i>Sports
+            </a>
+          </div>
+          <div class="section-separator"></div>
+
+          <div class="link-section">
+            <h4 class="section-title">More from YouTube</h4>
+            <a href="#" class="link-item">
+              <i class="uil uil-shield-plus"></i>YouTube Plus
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-headphones-alt"></i>YouTube Music
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-airplay"></i>YouTube Kids
+            </a>
+          </div>
+          <div class="section-separator"></div>
+
+          <div class="link-section">
+            <a href="#" class="link-item">
+              <i class="uil uil-setting"></i>Setting
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-file-medical-alt"></i>Report
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-question-circle"></i>Help
+            </a>
+            <a href="#" class="link-item">
+              <i class="uil uil-exclamation-triangle"></i>Feedback
+            </a>
+          </div>
+          <div class="section-separator"></div>
+        </div>
+      </aside>
+
+      <div class="content-wrapper">
+
+        <!-- Category List -->
+        <div class="category-list">
+          <button class="category-button active">All</button>
+          <button class="category-button">Gaming</button>
+          <button class="category-button">Music</button>
+          <button class="category-button">Podcasts</button>
+          <button class="category-button">Playlist</button>
+          <button class="category-button">HTML</button>
+          <button class="category-button">JavaScript</button>
+          <button class="category-button">Angular</button>
+          <button class="category-button">Web design</button>
+          <button class="category-button">Css</button>
+          <button class="category-button">K-pop</button>
+          <button class="category-button">Live</button>
+          <button class="category-button">Mixes</button>
+          <button class="category-button">Korean dramas</button>
+          <button class="category-button">Ai</button>
+          <button class="category-button">PHP</button>
+          <button class="category-button">IT</button>
+          <button class="category-button">Watched</button>
+          <button class="category-button">Node.js</button>
+        </div>
+
+        <!-- Video List -->
+        <div class="video-list">
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-1.jpg" class="thumbnail">
+              <p class="duration">3:49</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-1.png" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Akdong Musician(AKMU) - GIVE LOVE M/V
+                </h2>
+                <p class="channel-name">AKMU</p>
+                <p class="views">
+                  120M views &#183; 11 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-2.webp" class="thumbnail">
+              <p class="duration">19:43</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-2.jpeg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Anything You Can Fit In The Circle I’ll Pay For
+                </h2>
+                <p class="channel-name">MrBeast</p>
+                <p class="views">
+                  375M views &#183; 5 year ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-3.jpg" class="thumbnail">
+              <p class="duration">15:28</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-3.jpg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  BOM DIGUGUR , HELIZA KE KUBUR!
+                </h2>
+                <p class="channel-name">The Helmis</p>
+                <p class="views">
+                  24K views &#183; 6 year ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-4.webp" class="thumbnail">
+              <p class="duration">22:09</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-4.jpeg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  The Simplest Math Problem No One Can Solve - Collatz Conjecture
+                </h2>
+                <p class="channel-name">Veritasium</p>
+                <p class="views">
+                  18M views &#183; 4 months ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-5.jpg" class="thumbnail">
+              <p class="duration">18:19</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-5.jpg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Sunscreen Untuk Kulit Kombinasi
+                </h2>
+                <p class="channel-name">glowwe</p>
+                <p class="views">
+                  32K views &#183; 6 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-6.webp" class="thumbnail">
+              <p class="duration">11:17</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-6.jpeg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Kadane's Algorithm to Maximum Sum Subarray Problem
+                </h2>
+                <p class="channel-name">CS Dojo</p>
+                <p class="views">
+                  763K views &#183; 9 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-7.jpg" class="thumbnail">
+              <p class="duration">4:01</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-7.jpg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  One Direction - Night Changes
+                </h2>
+                <p class="channel-name">One Direction</p>
+                <p class="views">
+                  1B views &#183; 10 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-8.jpg" class="thumbnail">
+              <p class="duration">4:57</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-8.png" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  BIGBANG - ‘LAST DANCE’ M/V
+                </h2>
+                <p class="channel-name">BIGBANG</p>
+                <p class="views">
+                  160M views &#183; 8 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-9.webp" class="thumbnail">
+              <p class="duration">8:21</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-9.jpeg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Try Not To Laugh Challenge #9
+                </h2>
+                <p class="channel-name">Markiplier</p>
+                <p class="views">
+                  21M views &#183; 8 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-10.jpg" class="thumbnail">
+              <p class="duration">8:24</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-5.jpg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Top 5 Toner Di Drugstore
+                </h2>
+                <p class="channel-name">glowwe</p>
+                <p class="views">
+                  41K views &#183; 3 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="video-card">
+            <div class="thumbnail-container">
+              <img src="thumbnails/thumbnail-11.webp" class="thumbnail">
+              <p class="duration">3:49</p>
+            </div>
+            <div class="video-info">
+              <img src="channel-pictures/channel-10.jpeg" class="icon">
+              <div class="video-details">
+                <h2 class="title">
+                  Talking Tech and AI with Google CEO Sundar Pichai!
+                </h2>
+                <p class="channel-name">arques Brownlee</p>
+                <p class="views">
+                  43M views &#183; 4 years ago
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+      
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
